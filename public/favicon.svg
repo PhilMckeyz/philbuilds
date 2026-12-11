@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="8" fill="#000000" />
+  <rect x="2" y="2" width="60" height="60" rx="6" stroke="#3B3B3B" stroke-width="1.5" />
+  <!-- Geometric P -->
+  <path
+    d="M16 18H28.5C33.7467 18 37.5 21.3579 37.5 26.25C37.5 31.1421 33.7467 34.5 28.5 34.5H21.5V46H16V18ZM21.5 22.8V29.7H28C30.4853 29.7 32 28.35 32 26.25C32 24.15 30.4853 22.8 28 22.8H21.5Z"
+    fill="#F9F9F9"
+  />
+  <!-- Pixel accent motif -->
+  <rect x="42" y="34" width="6" height="6" fill="#E2E2E2" />
+  <rect x="48" y="40" width="6" height="6" fill="#777777" />
+  <rect x="42" y="40" width="6" height="6" fill="#F9F9F9" />
+</svg>
