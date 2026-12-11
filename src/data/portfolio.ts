@@ -47,8 +47,7 @@ export const PROFILE = {
   linkedinUrl: 'https://www.linkedin.com/in/philip-owolana-5a6398208/',
   linkedinLabel: 'Philip Owolana',
   footerTagline: 'PHILIP OWOLANA — AI OPERATIONS & SOLUTIONS',
-  portraitUrl:
-    'https://lh3.googleusercontent.com/aida/ALJJyrAimD-gRp6K2dK_99C7sV_cGr8IG9PFV0aHjGZzG9x8E8HCXKT_T3ewSgg8ciTc4ZdHJoLAMqIE4QRXKkcIcMivHJHdUAyFCgm0vWCBGP20xClT2GgQ-X1UuBOOUhK19z9s_fEpkcivQ6UxUztapCxQponowUpLW1PJX9w8k4_Vvi0VzWo-I6Tws0fcWcJknTBNOgGPsLE2mRdn25ntg_-D0tly1uwLKBiGuUqeSkOPIHr_T_qybvlfPw',
+  portraitUrl: '/assets/aistudio/SAIT-9649_03e4f1fd.jpg',
   portraitAlt: 'Black and white portrait of Philip Owolana',
 } as const;
 

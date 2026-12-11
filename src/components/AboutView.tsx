@@ -17,7 +17,7 @@ export function AboutView({ onExploreProjects, onOpenContact }: AboutViewProps) 
               src={PROFILE.portraitUrl}
               alt={PROFILE.portraitAlt}
               fallbackLabel="Philip Owolana"
-              className="w-full aspect-[4/5] object-cover object-top grayscale contrast-125"
+              className="w-full aspect-[4/5] object-cover object-top grayscale"
             />
           </div>
         </div>
