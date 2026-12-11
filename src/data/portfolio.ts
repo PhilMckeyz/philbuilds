@@ -47,7 +47,7 @@ export const PROFILE = {
   linkedinUrl: 'https://www.linkedin.com/in/philip-owolana-5a6398208/',
   linkedinLabel: 'Philip Owolana',
   footerTagline: 'PHILIP OWOLANA — AI OPERATIONS & SOLUTIONS',
-  portraitUrl: '/assets/aistudio/SAIT-9649_03e4f1fd.jpg',
+  portraitUrl: '/assets/aistudio/SAIT-9649_03e4f1fd_bw.jpg',
   portraitAlt: 'Black and white portrait of Philip Owolana',
 } as const;
 
